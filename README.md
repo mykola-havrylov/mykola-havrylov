@@ -1,7 +1,7 @@
 ## Hi, I'm Mykola
 
 Shopify developer based in Wrocław, Poland.
-Four years on Shopify, eight in web development.
+5+ years on Shopify, 9+ in web development.
 
 I build and rebuild Shopify storefronts: custom Liquid themes on Online Store 2.0, product data on native metafields instead of paid apps, and pages that load fast.
 
@@ -45,9 +45,9 @@ Live demos (development stores are always password protected; the password only 
 
 **Frontend:** JavaScript (ES6+), Web Components, HTML5, SCSS, Tailwind CSS, GSAP
 
-**Tools:** Git, Git-flow, GitHub CI/CD, Vite, Webpack, Figma
+**Tools:** Git, Git-flow, CI/CD with GitHub Actions (Theme Check, lint, Prettier, Lighthouse CI, asset builds), Shopify GitHub Integration, Vite, Webpack, Figma
 
-**Working knowledge:** React and TypeScript (refactoring and debugging in existing codebases) · Hydrogen, Shopify Functions, Checkout Extensibility (familiar, no commercial projects yet)
+**Working knowledge:** React and TypeScript (refactoring, bug fixing and new components in existing codebases) · Hydrogen, Shopify Functions, Checkout Extensibility (familiar, no commercial projects yet)
 
 ---
 
