@@ -23,7 +23,7 @@ Live demos (development stores are always password protected; the password only 
 - [cwv-demo.myshopify.com](https://cwv-demo.myshopify.com) · password `bielde`
 - [os2-sections-demo.myshopify.com](https://os2-sections-demo.myshopify.com) · password `tohcka`
 - [coffee-facets-demo.myshopify.com](https://coffee-facets-demo.myshopify.com/collections/coffee) · password `gawhiz`
-- [volume-discount-demo-fkoessif.myshopify.com](https://volume-discount-demo-fkoessif.myshopify.com/collections/volume-deal) · password `PASSWORD`
+- [volume-discount-demo-fkoessif.myshopify.com](https://volume-discount-demo-fkoessif.myshopify.com/collections/volume-deal) · password `euwuld`
 
 ---
 
